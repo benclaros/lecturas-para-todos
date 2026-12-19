@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+.nyc_output/
+cypress/videos/
+cypress/screenshots/
+frontend/cypress/videos/
+frontend/cypress/screenshots/
+frontend/coverage/
+frontend/.nyc_output/
+backend/coverage/
+*.log
+.DS_Store
+.env
+.env.local
